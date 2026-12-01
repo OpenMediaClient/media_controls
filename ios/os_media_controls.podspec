@@ -9,7 +9,7 @@ Pod::Spec.new do |s|
   s.description      = <<-DESC
 A Flutter plugin for integrating with OS-level media controls across iOS, tvOS, macOS, Android, and Windows.
                        DESC
-  s.homepage         = 'https://github.com/PlezyOrg/media_controls'
+  s.homepage         = 'https://github.com/OpenMediaClient/media_controls'
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'edde746' => 'https://github.com/edde746' }
   s.source           = { :path => '.' }
